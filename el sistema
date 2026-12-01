@@ -1,0 +1,29 @@
+#include <stdio.h>
+    int main(void){
+        float volts;
+        float temperatura;
+
+        printf("\n--Sistema de medicion de temperatura--\n");
+        printf("\n--Rango -3 hasta 10 volts--\n");
+        printf("\n--100 milivolts = 1 grado centigrado--");
+
+        printf("Ingrese el voltaje: \n");
+        scanf("%f", &volts);
+
+        temp = volts * 10;
+        
+        printf("\nTemperatura: %.2f C\n", temp);
+
+        if(volts >= -3 && volts < 1){
+            printf("Es fria\n");
+        } else if(volts >= 1 && volts < 4){
+            printf("ES templada\n");
+        } else if(volts >= 4 && volts <= 10){
+            printf("Es caliente\n");
+        }else{
+            printf("\nFuera del rango de medicion\n");
+        }
+
+
+        return 0;
+    }
