@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main(void){
+    int a;
+
+    printf("Introduzca un numero: ");
+    scanf("%d", &a);
+
+    if(a <= 10){
+        printf("El numero es %d", a);
+    }else
+    printf("Numero no valido");
+
+
+return 0;
+}
